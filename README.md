@@ -15,7 +15,7 @@ Features
 - Optional narrated historical tour
   
 - Animated characters and environmental effects
-- 
+  
 - Interactive historical field guide
   
 - Original photographs with recreation comparisons
